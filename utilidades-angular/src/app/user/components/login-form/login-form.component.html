@@ -1,0 +1,10 @@
+  <form method="post" [formGroup]="form" (ngSubmit)="onSubmit()" class="form form-auth">
+    @if (title!=null) {
+      <h1>{{title}}</h1>
+    }
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" formControlName="name">
+    <label for="password">Password</label>
+    <input type="password" name="password" id="password" formControlName="password">
+    <input type="submit" value="Log in">
+  </form>

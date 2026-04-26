@@ -1,0 +1,71 @@
+a {
+  text-decoration: none;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  padding-bottom: 1px;
+  box-shadow: 0px 2px 4px #33333369;
+  font-weight: bold;
+
+  &__left, &__middle, &__right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__left {
+    margin-right: auto;
+    font-size: large;
+  }
+
+  &__middle {
+    margin: auto;
+  }
+
+  &__right {
+    margin-left: auto;
+  }
+
+  &__title {
+    color: #333;
+  }
+
+  &__button {
+    border: 1px solid #333;
+    border-radius: 5px;
+    color: rgb(8, 0, 255);
+    //font-weight: bold;
+    font-size: medium;
+    font-weight: 400;
+    cursor: pointer;
+    padding: 5px 10px;
+
+    &:active {
+      color: rgba($color: #2617ff91, $alpha: 1);
+    }
+    &--login {
+      $bg-color: #84d1fb;
+      background-color: rgba($color: $bg-color, $alpha: 0.5);
+      &:hover {
+        background-color: rgba($color: $bg-color, $alpha: 1.0);
+      }
+    }
+    &--signup {
+      $bg-color: #84fbd9;
+      background-color: rgba($color: $bg-color, $alpha: 0.5);
+      &:hover {
+        background-color: rgba($color: $bg-color, $alpha: 1.0);
+      }
+    }
+    &--logout {
+      $bg-color: #84fbd9;
+      background-color: rgba($color: $bg-color, $alpha: 0.5);
+      &:hover {
+        background-color: rgba($color: $bg-color, $alpha: 1.0);
+      }
+    }
+  }
+}
